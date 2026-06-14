@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contactos — FisioVida</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav-wrapper">
+      <a href="index.html" class="logo">FisioVida</a>
+      <button class="menu-toggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="servicos.html">Serviços</a></li>
+        <li><a href="contactos.html" class="active">Contactos</a></li>
+        <li><a href="contactos.html" class="nav-cta">Marcar consulta</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-layout">
+        <div class="contact-info">
+          <h2>Vamos começar a sua recuperação</h2>
+          <p class="lead">Marque a sua avaliação inicial ou tire as suas dúvidas. Respondemos no próprio dia.</p>
+          <ul class="contact-details">
+            <li>
+              <span class="icon">📞</span>
+              <div>
+                <strong>Telefone</strong><br />
+                <a href="tel:+351210000000">21 XXX XX XX</a>
+              </div>
+            </li>
+            <li>
+              <span class="icon">✉️</span>
+              <div>
+                <strong>Email</strong><br />
+                <a href="mailto:geral@fisiovida.pt">geral@fisiovida.pt</a>
+              </div>
+            </li>
+            <li>
+              <span class="icon">📍</span>
+              <div>
+                <strong>Morada</strong><br />
+                Rua Exemplo, 00 — Lisboa
+              </div>
+            </li>
+            <li>
+              <span class="icon">🕒</span>
+              <div>
+                <strong>Horário</strong><br />
+                Segunda a Sexta, 9h às 19h
+              </div>
+            </li>
+          </ul>
+          <p class="contact-note">Estacionamento fácil · Acesso para mobilidade reduzida</p>
+        </div>
+
+        <div class="contact-form">
+          <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="4468697a-bdef-433a-ba7b-5fc8a1c03080" />
+            <input type="hidden" name="subject" value="Novo pedido de contacto - FisioVida" />
+            <div class="form-group">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="name" required />
+            </div>
+            <div class="form-group">
+              <label for="telefone">Telefone</label>
+              <input type="tel" id="telefone" name="telefone" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+            <div class="form-group">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="message" rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Marcar avaliação</button>
+            <div class="form-success">Obrigado! A sua mensagem foi enviada. Entraremos em contacto em breve.</div>
+            <div class="form-error">Ocorreu um erro ao enviar. Tente novamente ou contacte-nos por telefone.</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>FisioVida</h3>
+          <p>Fisioterapia personalizada em Lisboa, próxima e centrada em si.</p>
+        </div>
+        <div>
+          <h3>Contactos</h3>
+          <a href="tel:+351210000000">21 XXX XX XX</a>
+          <a href="mailto:geral@fisiovida.pt">geral@fisiovida.pt</a>
+          <p>Rua Exemplo, 00 — Lisboa</p>
+        </div>
+        <div>
+          <h3>Horário</h3>
+          <p>Segunda a Sexta, 9h às 19h</p>
+          <a href="contactos.html" class="btn btn-outline" style="margin-top:8px;">Marcar consulta</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 FisioVida. Todos os direitos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
